@@ -25,6 +25,7 @@ import Stonks from '@/icons/stonks.svg?react'
 import Theming from '@/icons/theming.svg?react'
 import Token from '@/icons/token.svg?react'
 import Tokens from '@/icons/tokens.svg?react'
+import Trends from '@/icons/trends.svg?react'
 import Versus from '@/icons/versus.svg?react'
 import WesAnderSlack from '@/icons/wes-anderslack.svg?react'
 import X from '@/icons/x.svg?react'
@@ -55,6 +56,14 @@ const PROJECTS = [
     to: 'https://stonks.zslabs.com',
     description: 'Because the world needs another stock ticker.',
     icon: <Stonks />,
+    meta: ['TanStack Start', 'React Aria', 'Tailwind CSS'],
+  },
+  {
+    label: 'Trends',
+    to: 'https://trends.zslabs.com',
+    description:
+      'Sports card and trading card game auctions ending soon on eBay.',
+    icon: <Trends />,
     meta: ['TanStack Start', 'React Aria', 'Tailwind CSS'],
   },
   {
