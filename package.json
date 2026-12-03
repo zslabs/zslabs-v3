@@ -30,7 +30,7 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@vercel/analytics": "2.0.1",
-    "allo-font": "1.1.1",
+    "allo-font": "1.2.3",
     "babel-plugin-react-compiler": "1.0.0",
     "framer-motion": "14.14.0",
     "nitro": "3.0.261103-rc",
