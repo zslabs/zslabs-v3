@@ -3,13 +3,13 @@ import { m } from 'framer-motion'
 import { Tab, TabList, TabPanel, Tabs as TabsRoot } from 'react-aria-components'
 
 import { List, ListItem } from '@/components/list'
+import Antigravity from '@/icons/antigravity.svg?react'
 import Backback from '@/icons/backpack.svg?react'
 import OnePassword from '@/icons/circle-lock.svg?react'
-import Cursor from '@/icons/cursor.svg?react'
 import Earbuds from '@/icons/earphones.svg?react'
 import Edge from '@/icons/edge.svg?react'
 import Mimestream from '@/icons/envelope.svg?react'
-import Figma from '@/icons/figma.svg?react'
+import FigCraft from '@/icons/figcraft.svg?react'
 import Ghost from '@/icons/ghost.svg?react'
 import GitHub from '@/icons/github.svg?react'
 import Iphone from '@/icons/iphone.svg?react'
@@ -29,13 +29,21 @@ const tabs = [
 function Software() {
   return (
     <List>
-      <ListItem icon={<Cursor />} label="Cursor" to="https://cursor.com/">
+      <ListItem
+        icon={<Antigravity />}
+        label="Antigravity"
+        to="https://antigravity.google/"
+      >
         I&apos;ve tried them all; Dreamweaver, Sublime Text, BB Edit, Textmate,
-        Atom, VS Code, etc.
+        Atom, VS Code, Cursor, etc.
       </ListItem>
-      <ListItem icon={<Figma />} label="Figma" to="https://www.figma.com">
-        Previously Sketch, but Figma is just too good to ignore; with a plethora
-        of community-driven plugins.
+      <ListItem
+        icon={<FigCraft />}
+        label="FigCraft"
+        to="https://getartcraft.com/apps/figcraft"
+      >
+        Previously Sketch, then Figma, but FigCraft is just too good to ignore;
+        built for speed.
       </ListItem>
       <ListItem
         icon={<Rectangle />}
