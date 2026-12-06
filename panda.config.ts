@@ -54,7 +54,8 @@ export const textStyles = defineTextStyles({
     value: {
       fontFamily: 'sans',
       // disambiguation (ss02), open 4/6/9 (ss03), roundness 30.
-      fontFeatureSettings: '"tnum" 1, "liga" 1, "ss02" 1, "ss03" 1',
+      fontFeatureSettings:
+        '"tnum" 1, "ss03" 1, "ss04" 1, "ss05" 1, "cv01" 1, "cv04" 1, "tnum" 1',
       fontVariationSettings: '"ROND" 50',
     },
   },
@@ -68,7 +69,6 @@ export const textStyles = defineTextStyles({
     description: 'The monospace text style - used in code blocks',
     value: {
       fontFamily: 'mono',
-      // Default 0 is slashed. ss09 is the open zero, and this face has no calt or liga.
       fontFeatureSettings: 'normal',
       fontVariationSettings: 'normal',
     },
