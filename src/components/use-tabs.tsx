@@ -1,8 +1,5 @@
-import { css } from '@css/css'
-import { m } from 'framer-motion'
-import { Tab, TabList, TabPanel, Tabs as TabsRoot } from 'react-aria-components'
-
 import { List, ListItem } from '@/components/list'
+import { Tab, TabList, TabPanel, Tabs as TabsRoot } from '@/components/tabs'
 import Antigravity from '@/icons/antigravity.svg?react'
 import Backback from '@/icons/backpack.svg?react'
 import OnePassword from '@/icons/circle-lock.svg?react'
@@ -158,63 +155,8 @@ function Gear() {
 export default function Tabs() {
   return (
     <TabsRoot defaultSelectedKey="software">
-      <TabList
-        aria-label="What I use"
-        items={tabs}
-        className={css({
-          marginBlockEnd: '8',
-          display: 'flex',
-          gap: '6',
-          alignItems: 'center',
-        })}
-      >
-        {(item) => (
-          <Tab
-            className={css({
-              position: 'relative',
-              fontSize: 'lg',
-              fontWeight: 'medium',
-              color: 'slate.11',
-              transitionProperty: 'color',
-              transitionDuration: 'fast',
-              transitionTimingFunction: 'default',
-              cursor: 'pointer',
-
-              _hover: {
-                color: 'slate.12',
-              },
-
-              _focus: {
-                outline: 'none',
-              },
-
-              _selected: {
-                color: 'slate.12',
-              },
-            })}
-          >
-            {({ isSelected }) => (
-              <>
-                {item.title}
-                {isSelected && (
-                  <m.span
-                    className={css({
-                      position: 'absolute',
-                      insetInline: '0',
-                      insetBlockEnd: '-1.5',
-                      height: '0.5',
-                      borderRadius: 'full',
-                      backgroundLinear: 'to-r',
-                      gradientFrom: 'blue.9',
-                      gradientTo: 'iris.9',
-                    })}
-                    layoutId="underline"
-                  />
-                )}
-              </>
-            )}
-          </Tab>
-        )}
+      <TabList aria-label="What I use" items={tabs}>
+        {(item) => <Tab>{item.title}</Tab>}
       </TabList>
       <TabPanel id="software">
         <Software />
