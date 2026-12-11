@@ -4,9 +4,9 @@ import Antigravity from '@/icons/antigravity.svg?react'
 import Backback from '@/icons/backpack.svg?react'
 import OnePassword from '@/icons/circle-lock.svg?react'
 import Earbuds from '@/icons/earphones.svg?react'
+import Edge from '@/icons/edge.svg?react'
 import Mimestream from '@/icons/envelope.svg?react'
 import FigCraft from '@/icons/figcraft.svg?react'
-import Firefox from '@/icons/firefox.svg?react'
 import Ghost from '@/icons/ghost.svg?react'
 import GitHub from '@/icons/github.svg?react'
 import HandWave from '@/icons/hand-wave.svg?react'
@@ -50,12 +50,8 @@ function Software() {
       >
         The easiest window-management tool I&apos;ve ever used.
       </ListItem>
-      <ListItem
-        icon={<Firefox />}
-        label="Firefox"
-        to="https://www.firefox.com/"
-      >
-        Privacy-focused, open-source, and my daily driver.
+      <ListItem icon={<Edge />} label="Edge" to="https://microsoft.com/edge">
+        Microsoft has really stepped-up their browser game.
       </ListItem>
       <ListItem icon={<Ghost />} label="Ghostty" to="https://ghostty.org">
         While I find myself using the built-in terminal for most things; this
