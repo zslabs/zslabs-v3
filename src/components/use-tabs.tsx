@@ -9,6 +9,7 @@ import FigCraft from '@/icons/figcraft.svg?react'
 import Firefox from '@/icons/firefox.svg?react'
 import Ghost from '@/icons/ghost.svg?react'
 import GitHub from '@/icons/github.svg?react'
+import HandWave from '@/icons/hand-wave.svg?react'
 import Iphone from '@/icons/iphone.svg?react'
 import Keyboard from '@/icons/keyboard.svg?react'
 import MBPro from '@/icons/mbpro.svg?react'
@@ -81,6 +82,9 @@ function Software() {
         to="https://1password.com"
       >
         Synced across all my devices; never had an issue.
+      </ListItem>
+      <ListItem icon={<HandWave />} label="Handy" to="https://handy.computer">
+        Fantastic dictation utility that works everywhere.
       </ListItem>
       <ListItem icon={<Reminders />} label="Apple Reminders">
         I&apos;ve tried a few different apps, but the iCloud integration and
