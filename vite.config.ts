@@ -20,6 +20,17 @@ function getCodeBlockTitle(metaRaw?: string) {
   return match?.[1] ?? match?.[2] ?? match?.[3] ?? null
 }
 
+function isModuleLevelDirectiveWarning(warning: {
+  code?: string
+  message: string
+}) {
+  return (
+    warning.code === 'MODULE_LEVEL_DIRECTIVE' &&
+    (warning.message.includes('"use client"') ||
+      warning.message.includes('"use server"'))
+  )
+}
+
 export default defineConfig({
   server: {
     port: 3000,
@@ -78,24 +89,20 @@ export default defineConfig({
     nitro({
       hooks: {
         'build:config'(_nitro, { rollup, rolldown }) {
-          const bundler = rolldown ?? rollup
-
-          if (!bundler) {
-            return
-          }
-
-          const previousOnWarn = bundler.onwarn
-
-          bundler.onwarn = (warning, warn) => {
-            if (
-              warning.code === 'MODULE_LEVEL_DIRECTIVE' &&
-              (warning.message.includes('"use client"') ||
-                warning.message.includes('"use server"'))
-            ) {
-              return
+          if (rolldown) {
+            const previousOnWarn = rolldown.onwarn
+            rolldown.onwarn = (warning, warn) => {
+              if (!isModuleLevelDirectiveWarning(warning)) {
+                previousOnWarn?.(warning, warn)
+              }
             }
-
-            previousOnWarn?.(warning, warn)
+          } else if (rollup) {
+            const previousOnWarn = rollup.onwarn
+            rollup.onwarn = (warning, warn) => {
+              if (!isModuleLevelDirectiveWarning(warning)) {
+                previousOnWarn?.(warning, warn)
+              }
+            }
           }
         },
       },

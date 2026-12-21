@@ -33,7 +33,7 @@
     "allo-font": "1.2.5",
     "babel-plugin-react-compiler": "1.0.0",
     "framer-motion": "15.0.3",
-    "nitro": "3.0.261103-rc",
+    "nitro": "3.0.261211-rc",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
     "react": "19.3.1",
@@ -45,7 +45,7 @@
     "remark-mdx-frontmatter": "6.0.0",
     "shiki": "4.6.1",
     "simple-git-hooks": "2.14.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
     "@pandacss/dev": "2.7.0",
