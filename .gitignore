@@ -48,3 +48,6 @@ tsconfig.tsbuildinfo
 
 # Panda CSS
 styled-system
+
+.agents/
+skills-lock.json

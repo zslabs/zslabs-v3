@@ -9,6 +9,7 @@ import React from 'react'
 import { css } from '@css/css'
 
 import GeneralObserver from '@/components/general-observer'
+import { getCodePenSrc } from '@/helpers/code-pen-src'
 
 export interface ICodePenProps {
   /** CodePen id */
@@ -44,11 +45,13 @@ export default function CodePen({
         className={css({
           width: 'full',
         })}
-        src={`https://codepen.io/team/codepen/embed${
-          clickToLoad ? '/preview' : ''
-        }/${codePenId}?height=265&theme-id=${theme}&default-tab=${tabs}${
-          editable ? '&editable=true' : ''
-        }`}
+        src={getCodePenSrc({
+          codePenId,
+          tabs,
+          clickToLoad,
+          editable,
+          theme,
+        })}
       />
     </GeneralObserver>
   )

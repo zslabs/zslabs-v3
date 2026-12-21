@@ -4,7 +4,9 @@ import { css } from '@css/css'
 import type { MDXComponents } from 'mdx/types'
 
 import Alert from '@/components/alert'
-import AutoLinkHeader from '@/components/auto-link-header'
+import AutoLinkHeader, {
+  HeadingSlugContext,
+} from '@/components/auto-link-header'
 import type { BlockquoteProps } from '@/components/blockquote'
 import Blockquote from '@/components/blockquote'
 import CodePen from '@/components/code-pen'
@@ -13,6 +15,7 @@ import { Columns, Column } from '@/components/columns'
 import Prose from '@/components/prose'
 import type { TextLinkProps } from '@/components/text-link'
 import TextLink from '@/components/text-link'
+import { createSlugger } from '@/helpers/slug'
 
 interface ImageComponentProps {
   alt?: string
@@ -106,9 +109,14 @@ export default function MDXContent({
 }: {
   Component: (props: Record<string, unknown>) => JSX.Element
 }) {
+  'use no memo'
+  const slugger = createSlugger()
+
   return (
-    <Prose>
-      <Component components={components} />
-    </Prose>
+    <HeadingSlugContext.Provider value={slugger}>
+      <Prose>
+        <Component components={components} />
+      </Prose>
+    </HeadingSlugContext.Provider>
   )
 }
