@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fontsource-variable/geist-mono": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.1",
     "@mdx-js/rollup": "3.1.1",
     "@pandacss/eslint-plugin": "2.8.0",
     "@rolldown/plugin-babel": "0.3.2",
