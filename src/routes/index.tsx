@@ -49,18 +49,6 @@ const PROJECT_TABS = [
     title: 'Utilities',
     items: [
       {
-        label: 'Versus',
-        to: 'https://vs.zslabs.com',
-        description: 'Compare athlete statistics across different eras.',
-        icon: <Versus />,
-      },
-      {
-        label: 'Stonks',
-        to: 'https://stonks.zslabs.com',
-        description: 'Because the world needs another stock ticker.',
-        icon: <Stonks />,
-      },
-      {
         label: 'Trends',
         to: 'https://trends.zslabs.com',
         description:
@@ -86,6 +74,18 @@ const PROJECT_TABS = [
         to: 'https://collection.zslabs.com',
         icon: <Collection />,
         description: 'Curated lists of eBay items; no filters needed.',
+      },
+      {
+        label: 'Versus',
+        to: 'https://vs.zslabs.com',
+        description: 'Compare athlete statistics across different eras.',
+        icon: <Versus />,
+      },
+      {
+        label: 'Stonks',
+        to: 'https://stonks.zslabs.com',
+        description: 'Because the world needs another stock ticker.',
+        icon: <Stonks />,
       },
     ],
   },
